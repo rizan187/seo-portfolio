@@ -82,12 +82,11 @@ If you add a real, verifiable result later, include the date range, the measurem
 ## Replace before publishing
 
 1. **Domain** — `SITE.url` in `src/data/site.js` (currently `https://rijanmaharjan.com.np`). Also update `public/robots.txt` and `public/sitemap.xml`.
-2. **LinkedIn** — `SITE.linkedin` in `src/data/site.js` (currently a placeholder profile URL).
-3. **Portrait** — `public/portrait/rijan-maharjan-880.{avif,webp,jpg}`. Replace all three with the same 4:5 crop when updating the photo, and keep the `880×1100` dimensions and descriptive `alt` text in `src/components/HeroVisual.jsx`.
-4. **Contact form** — the form composes a `mailto:` message and stores nothing. To use a form service, post to its endpoint from `src/sections/Contact.jsx` and add a success state.
-5. **CV** — edit `scripts/generate-cv.mjs`, then run `npm run cv`. Keep the PDF to one page and ATS-friendly.
-6. **OG image and icon** — edit `scripts/generate-assets.mjs`, then run `npm run assets`.
-7. **Year** — `SITE.year` in `src/data/site.js`.
+2. **Portrait** — `public/portrait/rijan-maharjan-880.{avif,webp,jpg}`. Replace all three with the same 4:5 crop when updating the photo, and keep the `880×1100` dimensions and descriptive `alt` text in `src/components/HeroVisual.jsx`.
+3. **Contact form** — the form composes a `mailto:` message and stores nothing. To use a form service, post to its endpoint from `src/sections/Contact.jsx` and add a success state.
+4. **CV** — edit `scripts/generate-cv.mjs`, then run `npm run cv`. Keep the PDF to one page and ATS-friendly.
+5. **OG image and icon** — edit `scripts/generate-assets.mjs`, then run `npm run assets`.
+6. **Year** — `SITE.year` in `src/data/site.js`.
 
 ## Deploying
 

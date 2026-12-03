@@ -1,4 +1,4 @@
-import { MapPin, Search } from 'lucide-react'
+import { Search } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 function PortraitPhoto() {
@@ -84,32 +84,6 @@ export default function HeroVisual() {
           <div className="aspect-[4/5]">
             <PortraitPhoto />
           </div>
-
-          <div className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-ink/75 to-transparent" />
-
-          <div className="absolute inset-x-0 top-0 flex items-center justify-between px-5 pt-5">
-            <span className="eyebrow text-cream/60">Portrait / 01</span>
-            <span className="flex items-center gap-1.5 rounded-full border border-white/10 bg-ink/40 px-2 py-1 backdrop-blur">
-              <span className="h-1.5 w-1.5 animate-pulse-dot rounded-full bg-lime" />
-              <span className="font-mono text-[7px] uppercase tracking-[0.14em] text-cream/75">
-                Open to work
-              </span>
-            </span>
-          </div>
-
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink via-ink/75 to-transparent px-5 pb-5 pt-24">
-            <p className="eyebrow text-lime">Rijan Maharjan</p>
-            <p className="mt-2 font-serif text-[1.75rem] leading-none text-cream">
-              Aspiring SEO professional
-            </p>
-            <p className="mt-2.5 flex items-center gap-1.5 text-[11px] text-mute">
-              <MapPin size={11} className="text-mint" />
-              Asan, Kathmandu · Nepal
-            </p>
-          </div>
-
-          <span className="pointer-events-none absolute bottom-4 right-4 h-7 w-7 border-b border-r border-lime/40" />
-          <span className="pointer-events-none absolute left-4 top-16 h-7 w-7 border-l border-t border-white/10" />
         </div>
 
         <div className="mt-5 lg:absolute lg:-bottom-16 lg:-left-16 lg:mt-0 lg:w-[330px]">

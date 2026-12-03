@@ -17,11 +17,8 @@ export const SITE = {
   education: 'BCA, Trinity International College',
   goal:
     'Seeking an SEO internship or junior SEO executive position where I can contribute to organic growth, learn advanced SEO strategies, and support digital marketing goals.',
-  // Replace with your live LinkedIn profile before publishing.
-  linkedin: 'https://www.linkedin.com/in/rijan-maharjan/',
   cv: '/rijan-maharjan-cv.pdf',
   year: 2026,
-  sameAs: ['https://www.linkedin.com/in/rijan-maharjan/'],
 }
 
 export const NAV_LINKS = [

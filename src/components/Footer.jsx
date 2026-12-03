@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowUp, ArrowUpRight, Download, Mail, MapPin, Phone } from 'lucide-react'
 import { SITE } from '../data/site'
-import { LinkedInIcon } from './SocialIcons'
 
 const explore = [
   { label: 'About', href: '/#about' },
@@ -40,15 +39,6 @@ export default function Footer() {
             </p>
             <span className="level-pill level-practicing mt-6">{SITE.availability}</span>
             <div className="mt-6 flex items-center gap-2">
-              <a
-                href={SITE.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="grid h-9 w-9 place-items-center rounded-full border border-line text-mute transition-colors hover:border-lime/40 hover:text-lime"
-                aria-label="LinkedIn profile"
-              >
-                <LinkedInIcon size={15} />
-              </a>
               <a
                 href={`mailto:${SITE.email}`}
                 className="grid h-9 w-9 place-items-center rounded-full border border-line text-mute transition-colors hover:border-lime/40 hover:text-lime"

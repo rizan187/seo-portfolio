@@ -42,7 +42,6 @@ const person = {
     'Web performance',
     'Responsive web design',
   ],
-  sameAs: SITE.sameAs,
 }
 
 const website = {

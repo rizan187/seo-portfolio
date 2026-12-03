@@ -10,7 +10,6 @@ import {
   Send,
 } from 'lucide-react'
 import Reveal from '../components/Reveal'
-import { LinkedInIcon } from '../components/SocialIcons'
 import { SITE } from '../data/site'
 
 const TOPICS = [
@@ -159,24 +158,6 @@ export default function Contact() {
                     </p>
                     <p className="mt-0.5 text-[12.5px] text-cream/85">{SITE.phone}</p>
                   </div>
-                </a>
-
-                <a
-                  href={SITE.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 rounded-xl border border-line bg-white/[0.018] px-4 py-3 transition-colors hover:border-line-soft hover:bg-white/[0.03]"
-                >
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-line text-lime">
-                    <LinkedInIcon size={13} />
-                  </span>
-                  <div className="flex-1">
-                    <p className="font-mono text-[7px] uppercase tracking-[0.14em] text-mute-2">
-                      LinkedIn
-                    </p>
-                    <p className="mt-0.5 text-[12.5px] text-cream/85">Rijan Maharjan</p>
-                  </div>
-                  <ArrowUpRight size={13} className="text-mute-2" />
                 </a>
 
                 <div className="flex items-center gap-3 rounded-xl border border-line bg-white/[0.018] px-4 py-3">
