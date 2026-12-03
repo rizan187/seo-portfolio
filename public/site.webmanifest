@@ -1,0 +1,18 @@
+{
+  "name": "Rijan Maharjan — SEO Portfolio",
+  "short_name": "Rijan Maharjan",
+  "description": "Portfolio and SEO insights from Rijan Maharjan, an aspiring SEO professional in Kathmandu, Nepal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#080a0f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
