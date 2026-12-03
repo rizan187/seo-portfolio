@@ -62,7 +62,7 @@ Content lives in `src/data`. Update a post, project, skill, tool, or FAQ there a
 - **Semantic markup.** One `h1` per page, ordered headings, landmarks, descriptive link text, skip link, native `<details>` FAQ (answers stay in the DOM), and accessible form labels.
 - **Crawl files.** `public/robots.txt` and `public/sitemap.xml` are the committed defaults; `npm run build` regenerates both in `dist/` from the site data so new posts and projects are included automatically.
 - **Internal linking.** Articles link to related articles, case studies, and homepage sections using descriptive anchor text.
-- **Images.** The portrait is a labelled SVG placeholder; when replaced with a photograph, use compressed WebP/AVIF with explicit dimensions and meaningful `alt` text.
+- **Images.** The hero portrait is served from `public/portrait/` as AVIF, WebP, and JPEG at 880×1100, with explicit dimensions, eager loading, and descriptive `alt` text.
 
 ## Design system
 
@@ -83,7 +83,7 @@ If you add a real, verifiable result later, include the date range, the measurem
 
 1. **Domain** — `SITE.url` in `src/data/site.js` (currently `https://rijanmaharjan.com.np`). Also update `public/robots.txt` and `public/sitemap.xml`.
 2. **LinkedIn** — `SITE.linkedin` in `src/data/site.js` (currently a placeholder profile URL).
-3. **Portrait** — replace `PortraitArt` in `src/components/HeroVisual.jsx` with a real photo, or keep the labelled placeholder. If using a photo, add width/height, `loading="lazy"` (except the hero), and descriptive `alt`.
+3. **Portrait** — `public/portrait/rijan-maharjan-880.{avif,webp,jpg}`. Replace all three with the same 4:5 crop when updating the photo, and keep the `880×1100` dimensions and descriptive `alt` text in `src/components/HeroVisual.jsx`.
 4. **Contact form** — the form composes a `mailto:` message and stores nothing. To use a form service, post to its endpoint from `src/sections/Contact.jsx` and add a success state.
 5. **CV** — edit `scripts/generate-cv.mjs`, then run `npm run cv`. Keep the PDF to one page and ATS-friendly.
 6. **OG image and icon** — edit `scripts/generate-assets.mjs`, then run `npm run assets`.

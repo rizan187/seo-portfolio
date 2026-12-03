@@ -1,86 +1,22 @@
 import { MapPin, Search } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
-function PortraitArt() {
+function PortraitPhoto() {
   return (
-    <svg
-      viewBox="0 0 520 650"
-      className="h-full w-full"
-      role="img"
-      aria-label="Portrait placeholder for Rijan Maharjan"
-      preserveAspectRatio="xMidYMid slice"
-    >
-      <defs>
-        <linearGradient id="portrait-bg" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#151c26" />
-          <stop offset="0.55" stopColor="#0e141c" />
-          <stop offset="1" stopColor="#090d13" />
-        </linearGradient>
-        <linearGradient id="portrait-bust" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#2b3646" />
-          <stop offset="0.6" stopColor="#202a38" />
-          <stop offset="1" stopColor="#151d28" />
-        </linearGradient>
-        <linearGradient id="portrait-glow" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#c9f26b" stopOpacity="0.3" />
-          <stop offset="1" stopColor="#74e3c1" stopOpacity="0" />
-        </linearGradient>
-        <pattern id="portrait-grid" width="34" height="34" patternUnits="userSpaceOnUse">
-          <path d="M34 0H0V34" fill="none" stroke="#ffffff" strokeOpacity="0.045" />
-        </pattern>
-        <radialGradient id="portrait-vignette" cx="50%" cy="42%" r="72%">
-          <stop offset="0.55" stopColor="#000000" stopOpacity="0" />
-          <stop offset="1" stopColor="#000000" stopOpacity="0.55" />
-        </radialGradient>
-      </defs>
-
-      <rect width="520" height="650" fill="url(#portrait-bg)" />
-      <rect width="520" height="650" fill="url(#portrait-grid)" />
-      <circle cx="330" cy="138" r="190" fill="url(#portrait-glow)" opacity="0.55" />
-
-      <circle cx="260" cy="268" r="172" fill="none" stroke="#c9f26b" strokeOpacity="0.18" />
-      <circle
-        cx="260"
-        cy="268"
-        r="214"
-        fill="none"
-        stroke="#c9f26b"
-        strokeOpacity="0.1"
-        strokeDasharray="2 10"
+    <picture className="block h-full w-full">
+      <source srcSet="/portrait/rijan-maharjan-880.avif" type="image/avif" />
+      <source srcSet="/portrait/rijan-maharjan-880.webp" type="image/webp" />
+      <img
+        src="/portrait/rijan-maharjan-880.jpg"
+        alt="Rijan Maharjan, aspiring SEO professional from Kathmandu, Nepal"
+        width="880"
+        height="1100"
+        loading="eager"
+        fetchPriority="high"
+        decoding="async"
+        className="h-full w-full object-cover"
       />
-      <path
-        d="M76 268h28M428 268h28M260 60v28M260 476v28"
-        stroke="#c9f26b"
-        strokeOpacity="0.22"
-      />
-
-      <path
-        d="M118 650c9-104 61-176 142-194 81 18 133 90 142 194H118z"
-        fill="url(#portrait-bust)"
-      />
-      <rect x="231" y="302" width="58" height="66" rx="22" fill="url(#portrait-bust)" />
-      <circle cx="260" cy="242" r="83" fill="url(#portrait-bust)" />
-      <path
-        d="M314 176c25 20 41 51 41 86 0 53-37 96-87 105 41 0 76-35 84-80 7-42-8-83-38-111z"
-        fill="#c9f26b"
-        opacity="0.16"
-      />
-      <path
-        d="M187 190c13-30 41-51 73-51 29 0 55 17 70 42-17-11-37-18-58-18-34 0-64 10-85 27z"
-        fill="#ffffff"
-        opacity="0.05"
-      />
-
-      <g stroke="#ffffff" strokeOpacity="0.055">
-        <path d="M0 356h520M0 386h520M0 416h520M0 446h520M0 476h520" />
-      </g>
-      <rect width="520" height="650" fill="url(#portrait-vignette)" />
-
-      <g fill="#c9f26b" opacity="0.7">
-        <circle cx="104" cy="104" r="2.4" />
-        <circle cx="424" cy="520" r="2.4" />
-      </g>
-    </svg>
+    </picture>
   )
 }
 
@@ -146,8 +82,10 @@ export default function HeroVisual() {
       <div className="relative">
         <div className="relative overflow-hidden rounded-[1.15rem] border border-line bg-panel">
           <div className="aspect-[4/5]">
-            <PortraitArt />
+            <PortraitPhoto />
           </div>
+
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-ink/75 to-transparent" />
 
           <div className="absolute inset-x-0 top-0 flex items-center justify-between px-5 pt-5">
             <span className="eyebrow text-cream/60">Portrait / 01</span>
