@@ -2,6 +2,7 @@ import { Braces, Code2, Gauge, MessagesSquare, MonitorSmartphone, Users } from '
 import { Link } from 'react-router-dom'
 import SectionHeading from '../components/SectionHeading'
 import Reveal from '../components/Reveal'
+import SerpPreview from '../components/SerpPreview'
 
 const SKILL_GROUPS = [
   {
@@ -184,6 +185,13 @@ export default function TechnicalEdge() {
               See the work behind the skills
               <span aria-hidden="true">→</span>
             </Link>
+
+            <figure className="mt-10 max-w-[360px]">
+              <figcaption className="eyebrow mb-3 text-mute-2">
+                Same page, as a searcher sees it
+              </figcaption>
+              <SerpPreview />
+            </figure>
           </Reveal>
 
           <div className="lg:col-span-7">
