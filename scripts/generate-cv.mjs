@@ -106,7 +106,7 @@ doc
   .fontSize(8.1)
   .fillColor(MUTED)
   .text(
-    'Asan, Kathmandu, Nepal  ·  maharjanrijan173@gmail.com  ·  +977-9863482063  ·  rijanmaharjan.com.np',
+    'Asan, Kathmandu, Nepal  ·  contact@rijanmaharjan0.com.np  ·  +977-9863482063  ·  rijanmaharjan.com.np',
     { lineGap: 1.2 },
   )
 

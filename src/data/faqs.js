@@ -42,6 +42,6 @@ export const FAQS = [
   {
     question: 'How can someone contact Rijan about an SEO opportunity?',
     answer:
-      'You can email me at maharjanrijan173@gmail.com or call +977-9863482063. There is also a contact form on this site, plus a downloadable CV. I usually reply to genuine opportunities and collaboration questions within a couple of days.',
+      'You can email me at contact@rijanmaharjan0.com.np or maharjanrijan173@gmail.com, or call +977-9863482063. There is also a contact form on this site, plus a downloadable CV. I usually reply to genuine opportunities and collaboration questions within a couple of days.',
   },
 ]

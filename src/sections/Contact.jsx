@@ -28,10 +28,15 @@ const initialForm = {
   message: '',
 }
 
+const EMAIL_CONTACTS = [
+  { label: 'Email', address: SITE.email },
+  { label: 'Alternate email', address: SITE.emailAlt },
+].filter((item) => item.address)
+
 export default function Contact() {
   const [form, setForm] = useState(initialForm)
   const [status, setStatus] = useState('idle')
-  const [copied, setCopied] = useState(false)
+  const [copiedEmail, setCopiedEmail] = useState('')
 
   const update = (event) => {
     const { name, value } = event.target
@@ -61,13 +66,13 @@ export default function Contact() {
     setStatus('opened')
   }
 
-  const copyEmail = async () => {
+  const copyEmail = async (address) => {
     try {
-      await navigator.clipboard.writeText(SITE.email)
-      setCopied(true)
-      window.setTimeout(() => setCopied(false), 2200)
+      await navigator.clipboard.writeText(address)
+      setCopiedEmail(address)
+      window.setTimeout(() => setCopiedEmail(''), 2200)
     } catch {
-      setCopied(false)
+      setCopiedEmail('')
     }
   }
 
@@ -109,30 +114,37 @@ export default function Contact() {
 
             <Reveal delay={80}>
               <div className="mt-9 space-y-2.5">
-                <div className="flex items-center gap-3 rounded-xl border border-line bg-white/[0.018] px-4 py-3">
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-line text-lime">
-                    <Mail size={13} />
-                  </span>
-                  <div className="min-w-0 flex-1">
-                    <p className="font-mono text-[7px] uppercase tracking-[0.14em] text-mute-2">
-                      Email
-                    </p>
-                    <a
-                      href={`mailto:${SITE.email}`}
-                      className="mt-0.5 block truncate text-[12.5px] text-cream/85 transition-colors hover:text-lime"
-                    >
-                      {SITE.email}
-                    </a>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={copyEmail}
-                    className="grid h-7 w-7 shrink-0 place-items-center rounded-md border border-line text-mute transition-colors hover:border-lime/30 hover:text-lime"
-                    aria-label={copied ? 'Email copied' : 'Copy email address'}
+                {EMAIL_CONTACTS.map(({ label, address }) => (
+                  <div
+                    key={address}
+                    className="flex items-center gap-3 rounded-xl border border-line bg-white/[0.018] px-4 py-3"
                   >
-                    {copied ? <Check size={12} /> : <Copy size={12} />}
-                  </button>
-                </div>
+                    <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-line text-lime">
+                      <Mail size={13} />
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <p className="font-mono text-[7px] uppercase tracking-[0.14em] text-mute-2">
+                        {label}
+                      </p>
+                      <a
+                        href={`mailto:${address}`}
+                        className="mt-0.5 block truncate text-[12.5px] text-cream/85 transition-colors hover:text-lime"
+                      >
+                        {address}
+                      </a>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => copyEmail(address)}
+                      className="grid h-7 w-7 shrink-0 place-items-center rounded-md border border-line text-mute transition-colors hover:border-lime/30 hover:text-lime"
+                      aria-label={
+                        copiedEmail === address ? `${label} copied` : `Copy ${label.toLowerCase()}`
+                      }
+                    >
+                      {copiedEmail === address ? <Check size={12} /> : <Copy size={12} />}
+                    </button>
+                  </div>
+                ))}
 
                 <a
                   href={`tel:${SITE.phoneHref}`}

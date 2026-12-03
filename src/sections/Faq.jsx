@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import SectionHeading from '../components/SectionHeading'
 import Reveal from '../components/Reveal'
 import { FAQS } from '../data/faqs'
+import { SITE } from '../data/site'
 
 export default function Faq() {
   return (
@@ -78,10 +79,10 @@ export default function Faq() {
                   Looking for something more specific? I&apos;m happy to talk through it.
                 </p>
                 <a
-                  href="mailto:maharjanrijan173@gmail.com"
+                  href={`mailto:${SITE.email}`}
                   className="font-mono text-[9px] uppercase tracking-[0.12em] text-[#1f3f2c] transition-colors hover:text-[#12151b]"
                 >
-                  maharjanrijan173@gmail.com ↗
+                  {SITE.email} ↗
                 </a>
               </div>
             </Reveal>
