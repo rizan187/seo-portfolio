@@ -106,7 +106,7 @@ doc
   .fontSize(8.1)
   .fillColor(MUTED)
   .text(
-    'Asan, Kathmandu, Nepal  ·  contact@rijanmaharjan0.com.np  ·  +977-9863482063  ·  rijanmaharjan.com.np',
+    'Asan, Kathmandu, Nepal  ·  contact@rijanmaharjan0.com.np  ·  +977-9863482063  ·  rijanmaharjan0.com.np',
     { lineGap: 1.2 },
   )
 
@@ -173,7 +173,7 @@ project(
 // Additional
 section('Additional')
 paragraph(
-  'Portfolio: rijanmaharjan.com.np — case studies, SEO insights, and a documented learning archive. Skill levels are self-assessed and labelled honestly; no certifications, client results, rankings, or traffic figures are claimed.',
+  'Portfolio: rijanmaharjan0.com.np — case studies, SEO insights, and a documented learning archive. Skill levels are self-assessed and labelled honestly; no certifications, client results, rankings, or traffic figures are claimed.',
 )
 
 doc.end()

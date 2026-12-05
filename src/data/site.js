@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Rijan Maharjan',
   shortName: 'Rijan',
-  url: 'https://rijanmaharjan.com.np',
+  url: 'https://rijanmaharjan0.com.np',
   locale: 'en_NP',
   title: 'Rijan Maharjan — Junior SEO Executive & SEO Intern in Nepal',
   role: 'Junior SEO Executive | SEO Intern | Web Optimization Enthusiast',

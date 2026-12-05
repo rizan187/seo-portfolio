@@ -51,7 +51,7 @@ const ogSvg = `
   <text x="72" y="506" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#98a2b1">Technical SEO, search intent, and the shift toward</text>
   <text x="72" y="530" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#98a2b1">answer and generative engines.</text>
 
-  <text x="72" y="582" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.6" fill="#7a8698">RIJANMAHARJAN.COM.NP</text>
+  <text x="72" y="582" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.6" fill="#7a8698">RIJANMAHARJAN0.COM.NP</text>
 
   <g transform="translate(742 214)">
     <rect x="0" y="0" width="384" height="230" rx="18" fill="url(#card)" stroke="#232c39" />

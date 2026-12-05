@@ -27,7 +27,7 @@ export default function SerpPreview() {
             R
           </span>
           <span className="text-[9px] font-medium text-cream/80">Rijan Maharjan</span>
-          <span className="font-mono text-[8px] text-mute-2">rijanmaharjan.com.np</span>
+          <span className="font-mono text-[8px] text-mute-2">rijanmaharjan0.com.np</span>
         </div>
         <p className="mt-2 text-[12px] font-medium leading-snug text-[#8fb8ff]">
           Rijan Maharjan — SEO Portfolio &amp; Insights

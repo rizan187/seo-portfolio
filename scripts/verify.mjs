@@ -103,7 +103,7 @@ for (const route of routes) {
     if (!(await exists(target))) problems.push(`${route}: broken link ${href}`)
   }
 
-  if (route !== '/404' && !sitemap.includes(`https://rijanmaharjan.com.np${route === '/' ? '/' : route}`)) {
+  if (route !== '/404' && !sitemap.includes(`https://rijanmaharjan0.com.np${route === '/' ? '/' : route}`)) {
     problems.push(`${route}: missing from sitemap`)
   }
 }
